@@ -1,0 +1,6 @@
+{
+  "name": "Aperture RAW",
+  "description": "A Material You RAW photo editor with tone curves, multi-layer masking, HSL color mixer, 3-way color grading, presets, and DNG/RAW support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
